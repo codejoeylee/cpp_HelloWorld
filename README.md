@@ -2,11 +2,11 @@
 
 I’m building a foundation in C++ by creating small, focused programs that demonstrate core language features. This project helps me practice compilation, standard input/output, and string handling.
 
-This software is a simple console application written in C++. It prints a greeting to the user, prompts for their name, and responds with a personalized message.
+This software is a simple console application written in C++. It prints a Hello World! to the user.
 
 My purpose for creating this software was to set up a working C++ development environment with clang and establish a workflow for future modules using Git and GitHub.
 
-[Software Demo Video](https://youtu.be/YOUR_VIDEO_ID_HERE)
+[Software Demo Video](https://www.youtube.com/watch?v=Q-qHwjayf1o&t=4s)
 
 # Development Environment
 
